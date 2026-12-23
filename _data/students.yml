@@ -1,6 +1,7 @@
 #- name:
 #  photo: rock.jpg
 #  info:
+#  subject:
 #  email:
 #  number_educ:
 #  education1:
@@ -8,4 +9,6 @@
 #  education3:
 #  education4:
 
-
+- name: Dries Kallaert
+  info: Master's student
+  subject:
