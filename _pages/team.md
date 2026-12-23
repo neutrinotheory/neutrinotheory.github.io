@@ -63,7 +63,9 @@ permalink: /team/
 
 <div class="col-sm-6 clearfix">
   <h4>{{ member.name }}</h4>
-  <i>{{ member.info }} <!-- <br>email: <{{ member.email }}></i> -->
+  <i>{{ member.info }}</i>
+  {% if member.subject and member.subject != empty %}<br>{{ member.subject | escape }}{% endif %}
+  {% if member.education1 %}
   <ul style="overflow: hidden">
 
   {% if member.number_educ == 1 %}
@@ -89,6 +91,7 @@ permalink: /team/
   {% endif %}
 
   </ul>
+  {% endif %}
 </div>
 
 {% assign number_printed = number_printed | plus: 1 %}
