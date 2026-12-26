@@ -10,8 +10,8 @@
   description: The general azimuthal angle distribution of quasi-elastic neutrino-nucleus interactions was theoretically derived. This distribution exhibits a preference for scattering out of the lepton plane, caused by the parity-violating nature of the weak interaction. It was proven that only models incorporating the distortion of the final nucleon could explain this effect, questioning the validity of plane wave descriptions of this nucleon in exclusive measurements.
   authors: M. Vanderpoorten, A. Kumar Jha, M. El Baz, K. Niewczas, F. Sanchez, and N. Jachowicz
   link: 
-     url: https://arxiv.org/abs/2605.26877
-     display: arXiv (2026)
+     url: https://doi.org/10.1103/v9cl-1lkk
+     display: Physical Review D 114, 113008 (2026)
   highlight: 1
 
 - title: "Two-body current and axial form factor effects in charged-current quasielastic neutrino-nucleus scattering within the NEUT event generator"
@@ -26,8 +26,8 @@
   description: In this work, we improved the Ghent model for neutrino-induced single-pion production in the Delta resonance region. We applied a multipole decomposition and used K-matrix methods to enforce unitarity and Watson’s theorem. We refined the Delta contribution and included additional meson-exchange processes. These improvements resulted in better agreement with experimental data and a more reliable description of pion production.
   authors: M. Hooft, A. Nikolakopoulos, J. García-Marcos , Y. De Backer, T. Franco-Munoz, K. Niewczas, R. González-Jiménez, and N. Jachowicz
   link: 
-     url: https://arxiv.org/pdf/2603.29486
-     display: arXiv (2026)
+     url: https://doi.org/10.1103/dqgm-8sv5
+     display: Physical Review D 114, 056018 (2026)
   highlight: 1
 
 - title: "Electron-induced single-pion production to constrain the neutron structure in 40Ar. A proof of concept."
@@ -52,18 +52,18 @@
   authors: M. El Baz, F. Sánchez, N. Jachowicz, K. Niewczas, A. Kumar Jha, and A. Nikolakopoulos
   link:
     url: https://journals.aps.org/prd/abstract/10.1103/v7sz-vn3b
-    display: Physical Review D (2024)
+    display: Physical Review D 111, 113001 (2025)
   highlight: 0
 
 - title: "Theoretical tools for neutrino scattering: interplay between lattice QCD, EFTs, nuclear physics, phenomenology, and neutrino event generators"
   authors: L. Alvarez-Ruso, Y. Hayato, J. Nieves, N. Jachowicz, J. Sobczyk, et al.
   link:
-    url: https://doi.org/10.1088/1361-6471/adXXXX
-    display: Journal of Physics G (2025)
+    url: https://doi.org/10.1088/1361-6471/adae26
+    display: Journal of Physics G 52, 043001 (2025)
   highlight: 0
 
 - title: "The Ghent Hybrid model in NuWro: a new neutrino single-pion production model in the GeV regime"
-  authors: Qiyu Yan, Kaje Niewczas, Alexis Nikolakopoulos, R. González-Jiménez, and N. Jachowicz
+  authors: Qiyu Yan, Kajetan Niewczas, Alexis Nikolakopoulos, R. González-Jiménez, and N. Jachowicz
   link:
     url: https://link.springer.com/article/10.1007/JHEP12(2024)141
     display: Journal of High Energy Physics (2024)
@@ -84,7 +84,7 @@
   highlight: 0  
 
 - title: "Benchmarking intranuclear cascade models for neutrino scattering with relativistic optical potentials"
-  authors: A. Nikolapopoulos, R. González-Jiménez, N. Jachowicz, K. Niewczas, F. Sánchez, and J.M. Udías
+  authors: A. Nikolakopoulos, R. González-Jiménez, N. Jachowicz, K. Niewczas, F. Sánchez, and J.M. Udías
   link: 
     url: https://journals.aps.org/prc/abstract/10.1103/PhysRevC.105.054603
     display: Physical Review C (2022)
